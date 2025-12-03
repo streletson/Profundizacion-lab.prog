@@ -1,0 +1,35 @@
+@font-face {
+    font-family: 'ps2';
+    src: url('Fuentes/PressStart2P.ttf') format('truetype');
+}
+header{
+    font-family: ps2;
+
+    /* display:; */
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+
+
+    background-color: black;
+    color: green;
+
+}
+video{ 
+    max-width: 30%;
+    max-height: 30%;
+}
+body{
+    font-family: ps2;
+
+    background-color: black;
+    color: green;
+
+}
+footer{
+    font-family: ps2;
+
+    background-color: black;
+    color: green;
+
+}
